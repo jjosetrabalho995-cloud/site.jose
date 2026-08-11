@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>José Diniz | Desenvolvedor Front-End & Landing Pages</title>
+    
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Fonte Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho / Navegação -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">José Diniz</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Transformo Visitantes em Clientes com Landing Pages de Alta Conversão</h1>
+            <p>Desenvolvedor Front-End especializado em páginas rápidas, modernas, 100% otimizadas para celular e com integração direta ao WhatsApp.</p>
+            <a href="#contato" class="btn btn-primary">Solicitar Orçamento Grátis</a>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2>O Que Eu Faço</h2>
+            <div class="servicos-grid">
+                
+                <div class="servico-card">
+                    <div class="icon">🚀</div>
+                    <h3>Landing Pages</h3>
+                    <p>Páginas exclusivas e focadas na captura de leads e aumento de vendas para o seu negócio.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="icon">📱</div>
+                    <h3>Design Responsivo</h3>
+                    <p>Sites perfeitamente adaptados para qualquer dispositivo, focando na melhor experiência no celular.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="icon">💬</div>
+                    <h3>Integração WhatsApp</h3>
+                    <p>Botões e formulários inteligentes que enviam a mensagem do cliente direto para o seu WhatsApp.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="icon">🛠️</div>
+                    <h3>Ajustes e Otimização</h3>
+                    <p>Correções de bugs em HTML, CSS e JS, além de otimização de velocidade de carregamento.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Portfólio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Projetos Recentes</h2>
+            <div class="portfolio-grid">
+                
+                <!-- Projeto 1 -->
+<div class="portfolio-card">
+    <img src="projeto-odonto.png" class="portfolio-img" alt="Odontologia">
+    <h3>Landing Page - Clínica Odontológica</h3>
+    <p>Página de alta conversão para agendamentos de avaliações médicas via WhatsApp.</p>
+    <span class="tech-tag">HTML5</span>
+    <span class="tech-tag">CSS3</span>
+    <span class="tech-tag">JavaScript</span>
+</div>
+
+<!-- Projeto 2 -->
+<div class="portfolio-card">
+    <img src="projeto-gastos.png" class="portfolio-img" alt="Gastos">
+    <h3>Landing Page - Gastos Financeiros</h3>
+    <p>Site para gerenciamento e controle de gastos financeiros.</p>
+    <span class="tech-tag">HTML5</span>
+    <span class="tech-tag">CSS3</span>
+    <span class="tech-tag">JavaScript</span>
+</div>
+
+<!-- Projeto 3 -->
+<div class="portfolio-card">
+    <img src="projeto-drjoao.png" class="portfolio-img" alt="Dr. João">
+    <h3>Landing Page - Dr. João</h3>
+    <p>Fotos dos serviços prestados e agendamento direto pelo celular.</p>
+    <span class="tech-tag">HTML5</span>
+    <span class="tech-tag">CSS3</span>
+    <span class="tech-tag">JavaScript</span>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre / Contato com Formulário -->
+    <section id="contato" class="contato">
+        <div class="container contato-wrapper">
+            
+            <div class="contato-info">
+                <h2>Vamos fechar o seu projeto?</h2>
+                <p>Preencha o formulário ao lado para enviar uma mensagem direta para o meu WhatsApp com os detalhes do que você precisa.</p>
+                <p><strong>Atendimento rápido e orçamento sem compromisso.</strong></p>
+            </div>
+
+            <div class="contato-form-container">
+                <form id="form-contato">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome</label>
+                        <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="servico">Serviço de Interesse</label>
+                        <select id="servico" required>
+                            <option value="" disabled selected>Selecione uma opção</option>
+                            <option value="Landing Page Completa">Landing Page Completa</option>
+                            <option value="Ajustes ou Correção no Site">Ajustes ou Correção no Site</option>
+                            <option value="Otimização de Velocidade">Otimização de Velocidade</option>
+                            <option value="Outro Serviço">Outro Serviço</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Detalhes do Projeto</label>
+                        <textarea id="mensagem" rows="4" placeholder="Conte brevemente o que precisa..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-whats">Enviar Mensagem no WhatsApp 📲</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 José Diniz. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JS Externo -->
+    <script src="script.js"></script>
+</body>
+</html>
